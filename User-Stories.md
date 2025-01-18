@@ -122,10 +122,12 @@ When I'm on the /books/:id or /users/:id/reviews pages:
 
 # **Bonus Features**
 
-## **Search Functionality**
+### Search Functionality
+* Users can search for books using book titles and author names for results.
 
-As a logged\-in user or logged-out user, I want to be able to search for books or authors by keywords, and view relevant search results.
+### Add Flash Cards
+* Users can create flash cards to review words seen on their language journey.
 
-**Play Music**
+### Make a community blog
+* Have a section for user to discuss topics on language with each other to help themselves and others with meaningful discussions.
 
-As a logged\-in user or logged-out user, I want to create a deck of flashcards by highlighting common words in the browser.
