@@ -2,8 +2,6 @@
 
 **by Zechariah Dominguez**
 
-**<h1 align="center" >MVP</h1>**
-
 # **User**
 
 ## **Sign Up**
