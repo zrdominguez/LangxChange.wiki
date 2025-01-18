@@ -1,7 +1,5 @@
 **<h1 align="center" >Feature List</h1>**
 
-**by Zechariah Dominguez**
-
 # **User**
 
 ## **Sign Up**
